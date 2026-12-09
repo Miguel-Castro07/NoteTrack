@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NFR02005)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+
+# Tests
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
